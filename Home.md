@@ -1,4 +1,4 @@
-Welcome to the AirBnB-clone wiki!
+# Welcome to the AirBnB-clone wiki!
 
 [Database Schema Design](https://github.com/abramfelix1/AirBnB-clone/wiki/Database-Schema-Design)
 ---
