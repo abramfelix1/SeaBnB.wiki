@@ -6,3 +6,5 @@ Welcome to the AirBnB-clone wiki!
 
 [Features](https://github.com/abramfelix1/AirBnB-clone/wiki/Features)
 
+[Redux State](https://github.com/abramfelix1/AirBnB-clone/wiki/Redux-State)
+
